@@ -1,0 +1,3 @@
+public URL: http://Jamin-Public-ALB-938340294.ap-south-1.elb.amazonaws.com/
+Verified during lab session only; current availability unknown.
+See screenshots/07-public-alb.png and 08-feedback.png.

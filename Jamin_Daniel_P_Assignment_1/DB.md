@@ -1,0 +1,2 @@
+# Database tier
+RDS MySQL: jamin-mysql-rds; subnet group jamin-db-subnet-group; private DB subnets 10.0.8.0/23 and 10.0.10.0/23. Allow TCP 3306 from Jamin-App-SG. Use schema.sql to recreate the observed table structure (column types inferred). Run `SELECT * FROM feedback ORDER BY id;` and `SELECT COUNT(*) FROM feedback;`. Actual captured output is in SQL-output.txt and screenshots/09-sql-records.png. Configure credentials separately; never commit passwords.

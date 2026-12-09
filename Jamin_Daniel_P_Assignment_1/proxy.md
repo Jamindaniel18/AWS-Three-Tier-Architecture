@@ -1,0 +1,2 @@
+# Web tier
+Jamin-Web-EC2, Ubuntu t3.micro, Nginx. Install nginx, copy index.html to /var/www/html/index.html and nginx.conf to /etc/nginx/sites-available/default. Replace historical internal ALB hostname if rebuilding. Run `sudo nginx -t` and `sudo systemctl enable --now nginx` then `sudo systemctl reload nginx`. Verify `curl http://localhost/api/`. Public ALB HTTP 80 forwards to Jamin-Web-TG; internal ALB HTTP 5000 forwards to Jamin-App-TG.

@@ -1,0 +1,11 @@
+[Unit]
+Description=Gunicorn Flask Feedback Application
+After=network-online.target
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/Three-Tier-Architecture
+EnvironmentFile=/etc/feedback-app/app.env
+ExecStart=/home/ubuntu/Three-Tier-Architecture/venv/bin/gunicorn --workers 1 --bind 0.0.0.0:5000 app:app
+Restart=on-failure
+[Install]
+WantedBy=multi-user.target

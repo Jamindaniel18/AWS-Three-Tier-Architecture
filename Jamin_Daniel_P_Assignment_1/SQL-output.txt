@@ -1,0 +1,6 @@
+Captured 8 December 2026; transcribed from actual query screenshot (not a new query).
+SELECT * FROM feedback ORDER BY id;
+1 | Jamin | jamin@example.com | My AWS three tier architecture test | 2026-12-08 13:43:34
+2 | Jamin | jamin@example.com | Nginx reverse proxy integration test | 2026-12-08 14:15:09
+3 | Jamin Daniel P | jamindaniel124@gmail.com | successfully done | 2026-12-08 14:28:11
+Total feedback records: 3
